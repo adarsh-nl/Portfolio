@@ -332,6 +332,34 @@ instead, display a burger menu.
   text-underline-offset: 2px;
 }
 
+.profile-card-links {
+  align-items: center;
+}
+
+.franklin-content .profile-card-links a.icon-link {
+  display: inline-flex;
+  color: #555555;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.franklin-content .profile-card-links a.icon-link:hover,
+.franklin-content .profile-card-links a.icon-link:focus-visible {
+  color: #000000;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.profile-card-links a.icon-link svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+html[data-theme="dark"] .franklin-content .profile-card-links a.icon-link { color: #aaaaaa; }
+html[data-theme="dark"] .franklin-content .profile-card-links a.icon-link:hover,
+html[data-theme="dark"] .franklin-content .profile-card-links a.icon-link:focus-visible { color: #ffffff; }
+
 .cv-updated {
   color: #666666;
   font-size: 0.75em;
