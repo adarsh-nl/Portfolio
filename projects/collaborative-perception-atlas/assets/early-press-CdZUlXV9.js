@@ -1,0 +1,1 @@
+import{C as e}from"./react-Dok4NA-P.js";var t,n=n=>{t=e(n)?n:void 0},r=()=>{t=void 0},i={pointerdown:n,pointerup:r,pointercancel:r},a=e=>{for(let t in i)window[e](t,i[t],!0)};function o(){return typeof window>`u`?r:(a(`addEventListener`),()=>{a(`removeEventListener`),r()})}export{o as n,t};
